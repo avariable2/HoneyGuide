@@ -4,27 +4,26 @@ I build native applications and practical AI systems, with an emphasis on privac
 
 ## Public code samples
 
-### [Honeyguide](https://github.com/avariable2/LocalMenu) — Private-by-default document assistant for macOS
+### [HoneyGuide](https://github.com/avariable2/HoneyGuide): Private-by-default document assistant for macOS
 SwiftUI • Ollama • locally hosted LLMs • SQLite FTS5/BM25 • Apple Vision • PDFKit
 
 An assistant that answers questions about explicitly selected local documents. It combines constrained read-only tools, source-linked answers, OCR and resource-bounded document indexing. Optional cloud-model mode has clearly documented privacy trade-offs.
 
-### [Bordero (iOS)](https://github.com/avariable2/Bordero_Swift) — Business workflow software
+### [Bordero (iOS)](https://github.com/avariable2/Bordero_Swift): Business workflow software
 SwiftUI • Core Data • document/PDF workflows
 
 Native application for managing clients, billing documents and status tracking. Demonstrates how to translate everyday business needs into usable software.
 
-### [TokenTextField](https://github.com/avariable2/TokenTextField) — Reusable UI component
+### [TokenTextField](https://github.com/avariable2/TokenTextField): Reusable UI component
 SwiftUI
 
 A compact SwiftUI text-entry component for token/tag-style input.
 
 ## Private R&D / case studies (source not published)
 
-- **Cora:** experimental on-device medical-document retrieval and extraction. Focus: retrieval quality, source traceability and personal-data privacy. No medical reliability or clinical validation claim is made here.
 - **AnonymisPDF:** macOS document anonymization research using entity detection and PDF processing. Implementation and product-specific logic remain private.
 - **Cosmo:** static website publishing and editor architecture; proprietary business and infrastructure details are not disclosed.
-- **Eiko / Finisher:** native mobile and API engineering for a sports/social application; commercial implementation remains private.
+- **Eiko / Finisher:** sports/social application. I am its co-founder and lead developer (iOS, Android, API); it is published under my co-founder's App Store account. Commercial implementation remains private.
 
 ## Technical interests
 
